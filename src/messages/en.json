@@ -1,0 +1,134 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "experience": "Experience",
+    "projects": "Projects",
+    "skills": "Skills",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Uttam",
+    "title": "Full Stack Developer (MERN Stack)",
+    "description": "Computer Science student building scalable full-stack applications with React.js, Node.js, and MongoDB, with a strong foundation in secure JWT authentication, optimized REST APIs, C++, and system design.",
+    "cta": {
+      "resume": "Download Resume",
+      "contact": "Get In Touch"
+    }
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "Full Stack Developer & Computer Science Student",
+    "description": "I'm a Computer Science undergraduate at KIET Group of Institutions specializing in the MERN stack. I enjoy building end-to-end applications, from designing MongoDB schemas and REST APIs to shipping responsive React front-ends, while keeping a strong foundation in Data Structures & Algorithms and System Design through consistent problem solving on LeetCode.",
+    "highlights": {
+      "title": "Key Expertise",
+      "items": [
+        "MERN Stack Development (MongoDB, Express, React, Node.js)",
+        "JWT Authentication & Role-Based Access Control",
+        "REST API Design & Optimization",
+        "Data Structures & Algorithms",
+        "System Design (C++, OOP)",
+        "Database Design (MongoDB, MySQL)"
+      ]
+    },
+    "education": {
+      "title": "Education",
+      "degree": "B.Tech in Computer Science",
+      "university": "KIET Group of Institutions",
+      "achievements": [
+        "CGPA: 8.0 (till 5th semester)",
+        "2023 - 2027",
+        "Focus: Full Stack Development & Data Structures & Algorithms"
+      ]
+    }
+  },
+  "experience": {
+    "title": "Professional Experience",
+    "subtitle": "Hands-on engineering experience building scalable systems",
+    "positions": [
+      {
+        "title": "Software Engineering Virtual Internship",
+        "company": "Volmint Technologies",
+        "period": "Nov 2025 - Jan 2026",
+        "location": "Remote",
+        "type": "Internship",
+        "description": "Engineered a modular inventory system and hybrid database layer, focusing on scalable system design, query optimization, and disciplined version control.",
+        "achievements": [
+          "Engineered a modular inventory system in C++ using OOP principles to ensure long-term scalability and maintainability",
+          "Architected a SQL abstraction layer to handle high-concurrency requests and manage real-time data flow",
+          "Streamlined query execution plans and database schemas, significantly reducing data retrieval latency for large datasets",
+          "Managed complex Git branching strategies and version control workflows to maintain 100% codebase integrity during development"
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "subtitle": "A showcase of full-stack MERN projects spanning e-commerce, marketplace, and fintech applications.",
+    "certifications": {
+      "title": "Professional Certifications",
+      "subtitle": "Industry-recognized certifications validating front-end development expertise."
+    },
+    "accomplishments": {
+      "title": "Achievements",
+      "subtitle": "Hackathon participation and competitive programming milestones."
+    },
+    "cta": {
+      "title": "Interested in Working Together?",
+      "description": "Let's discuss how I can help build scalable, secure full-stack applications with the MERN stack for your next project.",
+      "button": "Start a Conversation"
+    }
+  },
+  "skills": {
+    "title": "Technical Skills",
+    "subtitle": "Comprehensive expertise across the MERN stack, databases, and developer tooling",
+    "categories": {
+      "cybersecurity": "Core Computer Science",
+      "technical": "Technical Skills",
+      "tools": "Developer Tools & Platforms",
+      "certifications": "Certifications & Training"
+    }
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Have a project in mind or an opportunity to discuss? Let's connect and build something great together.",
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "subject": "Subject",
+      "message": "Your Message",
+      "send": "Send Message",
+      "sending": "Sending..."
+    },
+    "info": {
+      "email": "Email",
+      "linkedin": "LinkedIn",
+      "github": "GitHub"
+    },
+    "success": "Message sent successfully! I'll get back to you soon.",
+    "error": "Failed to send message. Please try again."
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "description": "Full Stack Developer specializing in the MERN stack, REST API design, secure authentication, and scalable system design."
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try Again",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "inProgress": "In Progress",
+    "completed": "Completed",
+    "academicAchievement": "Academic Achievement",
+    "scrollDown": "Scroll Down",
+    "yearsExperience": "Projects Built",
+    "securityProjects": "LeetCode Problems Solved",
+    "certifications": "Certifications",
+    "location": "Location",
+    "securityAssessments": "Security Assessments"
+  }
+}
