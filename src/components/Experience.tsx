@@ -1,30 +1,36 @@
-'use client'
+"use client";
 
-import { motion } from 'framer-motion'
-import { Calendar, MapPin, Building, CheckCircle } from 'lucide-react'
-import { useLanguage } from '@/contexts/LanguageContext'
+import { motion } from "framer-motion";
+import { Calendar, MapPin, Building, CheckCircle } from "lucide-react";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 const Experience = () => {
-  const { t } = useLanguage()
+  const { t, tArray } = useLanguage();
 
   const getAchievements = (index: number): string[] => {
-    const achievementsStr = t(`experience.positions.${index}.achievements`)
-    return Array.isArray(achievementsStr) ? achievementsStr : [achievementsStr]
-  }
+    return tArray(`experience.positions.${index}.achievements`);
+  };
 
   const experiences = [
     {
-      title: t('experience.positions.0.title'),
-      company: t('experience.positions.0.company'),
-      location: t('experience.positions.0.location'),
-      period: t('experience.positions.0.period'),
-      type: t('experience.positions.0.type'),
-      description: t('experience.positions.0.description'),
+      title: t("experience.positions.0.title"),
+      company: t("experience.positions.0.company"),
+      location: t("experience.positions.0.location"),
+      period: t("experience.positions.0.period"),
+      type: t("experience.positions.0.type"),
+      description: t("experience.positions.0.description"),
       achievements: getAchievements(0),
-      technologies: ["C++", "OOP", "SQL", "Database Design", "Git", "System Design"],
-      color: "from-blue-500 to-blue-600"
-    }
-  ]
+      technologies: [
+        "C++",
+        "OOP",
+        "SQL",
+        "Database Design",
+        "Git",
+        "System Design",
+      ],
+      color: "from-blue-500 to-blue-600",
+    },
+  ];
 
   return (
     <section id="experience" className="py-20 bg-white dark:bg-slate-900">
@@ -37,10 +43,13 @@ const Experience = () => {
           className="text-center mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-bold text-slate-900 dark:text-white mb-4">
-            {t('experience.title').split(' ')[0]} <span className="text-cyber-600">{t('experience.title').split(' ').slice(1).join(' ')}</span>
+            {t("experience.title").split(" ")[0]}{" "}
+            <span className="text-cyber-600">
+              {t("experience.title").split(" ").slice(1).join(" ")}
+            </span>
           </h2>
           <p className="text-xl text-slate-600 dark:text-slate-400 max-w-3xl mx-auto">
-            {t('experience.subtitle')}
+            {t("experience.subtitle")}
           </p>
         </motion.div>
 
@@ -58,27 +67,33 @@ const Experience = () => {
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: index * 0.2 }}
                 className={`relative flex flex-col md:flex-row items-center ${
-                  index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'
+                  index % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"
                 }`}
               >
                 {/* Timeline Dot */}
                 <div className="absolute left-4 md:left-1/2 transform md:-translate-x-1/2 w-4 h-4 bg-white dark:bg-slate-900 border-4 border-cyber-500 rounded-full z-10"></div>
 
                 {/* Content Card */}
-                <div className={`w-full md:w-5/12 ml-12 md:ml-0 ${
-                  index % 2 === 0 ? 'md:mr-auto md:pr-8' : 'md:ml-auto md:pl-8'
-                }`}>
+                <div
+                  className={`w-full md:w-5/12 ml-12 md:ml-0 ${
+                    index % 2 === 0
+                      ? "md:mr-auto md:pr-8"
+                      : "md:ml-auto md:pl-8"
+                  }`}
+                >
                   <div className="bg-slate-50 dark:bg-slate-800 p-8 rounded-2xl shadow-lg border border-slate-200 dark:border-slate-700 hover:shadow-xl transition-shadow duration-300">
                     {/* Header */}
                     <div className="mb-6">
-                      <div className={`inline-block px-3 py-1 rounded-full text-sm font-medium text-white bg-gradient-to-r ${exp.color} mb-3`}>
+                      <div
+                        className={`inline-block px-3 py-1 rounded-full text-sm font-medium text-white bg-gradient-to-r ${exp.color} mb-3`}
+                      >
                         {exp.type}
                       </div>
-                      
+
                       <h3 className="text-2xl font-bold text-slate-900 dark:text-white mb-2">
                         {exp.title}
                       </h3>
-                      
+
                       <div className="space-y-1 text-slate-600 dark:text-slate-400">
                         <div className="flex items-center space-x-2">
                           <Building className="w-4 h-4" />
@@ -102,10 +117,15 @@ const Experience = () => {
 
                     {/* Achievements */}
                     <div className="mb-6">
-                      <h4 className="font-semibold text-slate-900 dark:text-white mb-3">Key Achievements:</h4>
+                      <h4 className="font-semibold text-slate-900 dark:text-white mb-3">
+                        Key Achievements:
+                      </h4>
                       <ul className="space-y-2">
                         {exp.achievements.map((achievement, i) => (
-                          <li key={i} className="flex items-start space-x-2 text-sm text-slate-600 dark:text-slate-300">
+                          <li
+                            key={i}
+                            className="flex items-start space-x-2 text-sm text-slate-600 dark:text-slate-300"
+                          >
                             <CheckCircle className="w-4 h-4 text-cyber-500 mt-0.5 flex-shrink-0" />
                             <span>{achievement}</span>
                           </li>
@@ -115,7 +135,9 @@ const Experience = () => {
 
                     {/* Technologies */}
                     <div>
-                      <h4 className="font-semibold text-slate-900 dark:text-white mb-3">Technologies Used:</h4>
+                      <h4 className="font-semibold text-slate-900 dark:text-white mb-3">
+                        Technologies Used:
+                      </h4>
                       <div className="flex flex-wrap gap-2">
                         {exp.technologies.map((tech, i) => (
                           <span
@@ -146,17 +168,21 @@ const Experience = () => {
             { number: "3+", label: "MERN Projects" },
             { number: "247+", label: "LeetCode Problems Solved" },
             { number: "1", label: "Software Engineering Internship" },
-            { number: "100%", label: "Codebase Integrity Maintained" }
+            { number: "100%", label: "Codebase Integrity Maintained" },
           ].map((stat, index) => (
             <div key={index} className="text-center">
-              <div className="text-4xl font-bold text-cyber-600 mb-2">{stat.number}</div>
-              <div className="text-slate-600 dark:text-slate-400">{stat.label}</div>
+              <div className="text-4xl font-bold text-cyber-600 mb-2">
+                {stat.number}
+              </div>
+              <div className="text-slate-600 dark:text-slate-400">
+                {stat.label}
+              </div>
             </div>
           ))}
         </motion.div>
       </div>
     </section>
-  )
-}
+  );
+};
 
-export default Experience
+export default Experience;
